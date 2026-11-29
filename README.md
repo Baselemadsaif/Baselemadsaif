@@ -1,5 +1,12 @@
 # 💫 About Me:
-I'm currently learning DevOps and trying everything new. 
+
+Google Cloud-certified IT professional with a background in IT operations, identity and access management, and cloud security.
+
+Focused on DevOps and Cloud Engineering, with a strong interest in infrastructure automation, CI/CD, containerization, and reliable cloud-native systems.
+
+Currently building hands-on projects that emphasize automation, security, scalability, and operational reliability.
+
+Open to opportunities in DevOps and Cloud Engineering.
 
 
 ## 🌐 Socials:
